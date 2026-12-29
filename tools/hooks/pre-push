@@ -3,7 +3,7 @@
 #
 # It compares the exact contents of every new file in the push with the private checkouts on this machine: those beside
 # this one, and those in ~/Repos. An edited copy is not noticed. On a machine with no private checkout it does nothing.
-# Turned on by .claude/settings.json when an agent starts here; by hand: git config core.hooksPath tools/hooks
+# Turn it on once per clone: git config core.hooksPath tools/hooks
 # macOS runs this in bash 3.2: inside $( ) a case pattern needs its opening bracket.
 # Test: bash tools/hooks/test.sh
 set -uo pipefail
